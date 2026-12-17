@@ -1,0 +1,211 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    color: #17243b;
+}
+
+header {
+    background: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #3157a4;
+}
+
+nav a {
+    text-decoration: none;
+    color: #34415a;
+    margin-left: 25px;
+    font-size: 15px;
+}
+
+.hero {
+    padding: 75px 8%;
+    background: linear-gradient(120deg, #e8efff, #f7f9ff);
+}
+
+.hero h1 {
+    font-size: 42px;
+    max-width: 600px;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    color: #65718a;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.container {
+    padding: 50px 8%;
+}
+
+.section-title {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.career-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+}
+
+.career-card {
+    background: white;
+    padding: 27px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(20,40,80,0.06);
+    transition: 0.3s;
+}
+
+.career-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(20,40,80,0.12);
+}
+
+.career-card h3 {
+    font-size: 21px;
+    margin-bottom: 13px;
+}
+
+.career-card p {
+    color: #69758a;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.difficulty {
+    display: inline-block;
+    background: #e8efff;
+    color: #3157a4;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 18px 5%;
+    }
+
+    nav a {
+        margin-left: 10px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .container {
+        padding: 35px 5%;
+    }
+}
+.search-box {
+    margin-bottom: 30px;
+}
+
+.search-box input {
+    width: 100%;
+    max-width: 500px;
+    padding: 15px 20px;
+    border: 1px solid #dce3ef;
+    border-radius: 12px;
+    font-size: 15px;
+    outline: none;
+    background: white;
+    transition: 0.3s;
+}
+
+.search-box input:focus {
+    border-color: #3157a4;
+    box-shadow: 0 0 0 3px rgba(49, 87, 164, 0.1);
+}
+/* Manage Categories Page */
+
+.category-form {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(20,40,80,0.06);
+    margin-bottom: 35px;
+}
+
+.category-form input,
+.category-form textarea {
+    width: 100%;
+    padding: 13px;
+    margin-top: 10px;
+    border: 1px solid #dce3ef;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+.category-form button {
+    background: #3157a4;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+}
+
+.category-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.category-table th,
+.category-table td {
+    padding: 16px;
+    text-align: left;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.category-table th {
+    background: #17243b;
+    color: white;
+}
+
+.category-table tr:hover {
+    background: #f5f7fb;
+}
+
+.category-table a {
+    color: #3157a4;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.category-table button {
+    background: #dc5555;
+    color: white;
+    border: none;
+    padding: 8px 13px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+.category-message {
+    padding: 14px 18px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    background: #e8efff;
+    color: #3157a4;
+    font-weight: bold;
+}
