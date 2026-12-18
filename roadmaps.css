@@ -1,0 +1,197 @@
+
+/* General Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    color: #17243b;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 84%;
+    max-width: 1200px;
+    margin: 45px auto;
+}
+
+h1 {
+    color: #17243b;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+body > p {
+    color: #69758a;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+/* Roadmaps Grid */
+.roadmaps-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+    margin-top: 30px;
+}
+
+/* Roadmap Cards */
+.roadmap-card {
+    background: #ffffff;
+    padding: 27px;
+    border: 1px solid #e5eaf3;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(20,40,80,0.05);
+    transition: 0.3s ease;
+}
+
+.roadmap-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(20,40,80,0.09);
+}
+
+.roadmap-card h2 {
+    color: #17243b;
+    margin-bottom: 13px;
+    font-size: 21px;
+}
+
+.roadmap-card p {
+    color: #69758a;
+    line-height: 1.7;
+}
+
+/* Card Links */
+.roadmap-card a {
+    display: inline-block;
+    background: #3157a4;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 9px;
+    text-decoration: none;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.roadmap-card a:hover {
+    background: #243f78;
+}
+
+/* Roadmap Details */
+.section-title {
+    margin-top: 40px;
+    margin-bottom: 25px;
+    font-size: 25px;
+    color: #17243b;
+}
+
+/* Learning Step Cards */
+.roadmaps-container .roadmap-card {
+    position: relative;
+    border-left: 4px solid #3157a4;
+    padding: 25px 28px;
+}
+
+.roadmaps-container .roadmap-card h2 {
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+.roadmaps-container .roadmap-card p {
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Completed Status */
+.difficulty {
+    display: inline-block;
+    background: #e7f5ed;
+    color: #23804d;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+/* Complete Step Button */
+.roadmap-card form {
+    margin: 15px 0;
+}
+
+.roadmap-card form button {
+    background: #3157a4;
+    color: white;
+    border: none;
+    padding: 11px 19px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.roadmap-card form button:hover {
+    background: #243f78;
+}
+
+/* Learning Resources */
+.roadmap-card h3 {
+    color: #17243b;
+    font-size: 17px;
+    margin-top: 25px;
+    margin-bottom: 12px;
+    padding-top: 15px;
+    border-top: 1px solid #e8edf5;
+}
+
+.roadmap-card p strong {
+    color: #3157a4;
+}
+
+.roadmap-card p a {
+    background: #e8efff;
+    color: #3157a4;
+    padding: 7px 12px;
+    border-radius: 7px;
+    margin: 5px 0;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.roadmap-card p a:hover {
+    background: #d8e4ff;
+    color: #243f78;
+}
+
+/* Back Link */
+.container > a:first-child {
+    color: #3157a4;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.container > a:first-child:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        width: 90%;
+        margin: 30px auto;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    .roadmaps-container {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .roadmap-card {
+        padding: 22px;
+    }
+}
